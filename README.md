@@ -93,3 +93,7 @@ All build entry points live in `Scripts/`. Beta builds require a checkout on `be
 ## License
 
 e2Atlas uses the [GNU GPL v3 license](LICENSE). VLCKit is a replaceable dynamic framework under LGPL-2.1-or-later; its license and source links are included in `Resources` and in the app.
+
+## Repo activity
+
+![Alt](https://repobeats.axiom.co/api/embed/46541d49d86884d8fc08d52ccf8423a51b8235cb.svg "Repobeats analytics image")
