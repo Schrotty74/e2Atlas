@@ -86,7 +86,7 @@ The output is `Build/Final/e2Atlas.app`. The Final build requires a checkout on 
 
 Open `e2Atlas.xcodeproj` for development. `Scripts/generate-project.py` regenerates the project, and `Scripts/test.sh` runs the tests through Xcode. The SwiftPM manifest describes the modules; Xcode is the supported test runner because of VLCKit runtime loading.
 
-All build entry points live in `Scripts/`. Beta builds require a checkout on `beta`; Final builds require `main`. Dev stays local. `Scripts/package-final.sh 1.0.0-final` packages a clean, committed Final checkout as ZIP and DMG and writes `SHA256SUMS` under `dist/releases/final/1.0.0-final/`. Build and packaging scripts do not publish releases.
+All build entry points live in `Scripts/`. Beta builds require a checkout on `beta`; Final builds require `main`. Dev stays local. `Scripts/package-final.sh 1.0.0-final` packages a clean, committed Final checkout as ZIP and DMG and writes `SHA256SUMS.txt` under `dist/releases/final/1.0.0-final/`. Build and packaging scripts do not publish releases.
 
 </details>
 
