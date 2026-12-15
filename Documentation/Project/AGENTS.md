@@ -54,7 +54,9 @@
 
 ## Git und Veröffentlichung
 
-- Ein Nutzerauftrag wie „neue Beta erstellen“ umfasst die Vorbereitung des aktuellen freigegebenen Funktionsstands, Beta-Build, erforderliche Prüfungen, bereinigte Dokumentation, Commit und Push auf beta, passenden Beta-Tag sowie GitHub-Vorabrelease mit ZIP, DMG und SHA256SUMS. Nur bei ausdrücklich lokalem Build-Auftrag ohne Veröffentlichung bleiben Upload und Release aus. Dev und Final werden dadurch nicht veröffentlicht.
+- Veröffentliche pro öffentlicher Beta und Final genau eine `SHA256SUMS.txt`. Sie enthält für jede veröffentlichte DMG- oder ZIP-Datei eine Zeile mit Dateiname und SHA-256-Wert. Prüfe die Datei vor dem Upload. Veröffentliche keine zusätzlichen Einzeldateien mit Prüfsummen.
+
+- Ein Nutzerauftrag wie „neue Beta erstellen“ umfasst die Vorbereitung des aktuellen freigegebenen Funktionsstands, Beta-Build, erforderliche Prüfungen, bereinigte Dokumentation, Commit und Push auf beta, passenden Beta-Tag sowie GitHub-Vorabrelease mit ZIP, DMG und SHA256SUMS.txt. Nur bei ausdrücklich lokalem Build-Auftrag ohne Veröffentlichung bleiben Upload und Release aus. Dev und Final werden dadurch nicht veröffentlicht.
 
 - Changelog-Einträge immer auf Englisch verfassen.
 

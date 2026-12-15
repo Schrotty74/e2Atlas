@@ -51,7 +51,7 @@ ln -s "$applications_directory" "$staging/Applications"
 hdiutil create -volname "e2Atlas Beta $version" -srcfolder "$staging" -format UDZO "$release_dir/$artifact.dmg" > /dev/null
 (
   cd "$release_dir"
-  shasum -a 256 "$artifact.zip" "$artifact.dmg" > SHA256SUMS
-  shasum -a 256 -c SHA256SUMS
+  shasum -a 256 "$artifact.zip" "$artifact.dmg" > SHA256SUMS.txt
+  shasum -a 256 -c SHA256SUMS.txt
 )
-printf '%s\n' "$release_dir/$artifact.zip" "$release_dir/$artifact.dmg" "$release_dir/SHA256SUMS"
+printf '%s\n' "$release_dir/$artifact.zip" "$release_dir/$artifact.dmg" "$release_dir/SHA256SUMS.txt"
