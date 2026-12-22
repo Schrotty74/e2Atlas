@@ -15,3 +15,11 @@ dist/
 /Docs/
 /Design/
 /Local/
+
+# Secrets & certificates
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.p8
